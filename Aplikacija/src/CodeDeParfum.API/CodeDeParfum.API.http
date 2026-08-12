@@ -1,0 +1,6 @@
+@CodeDeParfum.API_HostAddress = http://localhost:5139
+
+GET {{CodeDeParfum.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

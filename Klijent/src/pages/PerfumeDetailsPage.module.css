@@ -1,0 +1,166 @@
+.detailsContainer {
+  padding: 2rem 1rem;
+}
+
+.backLink {
+  display: inline-block;
+  color: #aaa;
+  text-decoration: none;
+  margin-bottom: 2rem;
+  transition: color 0.2s;
+}
+
+.backLink:hover {
+  color: var(--color-gold, #D4AF37);
+}
+
+.contentWrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+
+@media (min-width: 768px) {
+  .contentWrapper {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+}
+
+.imageColumn {
+  flex: 1;
+}
+
+.imageBox {
+  background: rgba(255, 255, 255, 0.02);
+  border-radius: 12px;
+  padding: 2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.image {
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 10px 20px rgba(0,0,0,0.5));
+}
+
+.infoColumn {
+  flex: 1.5;
+}
+
+.brand {
+  font-size: 1.2rem;
+  color: #aaa;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 0.5rem;
+}
+
+.name {
+  font-family: 'Playfair Display', serif;
+  font-size: 3rem;
+  color: var(--color-gold, #D4AF37);
+  margin-top: 0;
+  margin-bottom: 1rem;
+  line-height: 1.2;
+}
+
+.metaInfo {
+  display: flex;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+  font-size: 1.1rem;
+}
+
+.rating {
+  color: var(--color-gold, #D4AF37);
+  font-weight: bold;
+}
+
+.year {
+  color: #888;
+}
+
+.description {
+  line-height: 1.8;
+  color: #ddd;
+  margin-bottom: 2.5rem;
+  font-size: 1.1rem;
+}
+
+.notesSection {
+  background: rgba(255, 255, 255, 0.03);
+  padding: 1.5rem;
+  border-radius: 8px;
+  border-left: 3px solid var(--color-gold, #D4AF37);
+}
+
+.notesTitle {
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+  font-size: 1.2rem;
+  color: #fff;
+}
+
+.notesGrid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.noteTag {
+  background: rgba(0, 0, 0, 0.3);
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.noteCategoryGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+  width: 100%;
+}
+
+.categoryLabel {
+  font-size: 0.9rem;
+  color: var(--color-gold, #D4AF37);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-weight: 600;
+}
+
+.categoryNotes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.noteName {
+  font-weight: 500;
+  color: #eee;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 6px 14px;
+  border-radius: 16px;
+  border: 1px solid rgba(212, 175, 55, 0.2);
+  font-size: 0.95rem;
+}
+
+.loading, .error {
+  text-align: center;
+  padding: 4rem;
+  font-size: 1.2rem;
+  color: #aaa;
+}
+
+.error {
+  color: #f44336;
+}
